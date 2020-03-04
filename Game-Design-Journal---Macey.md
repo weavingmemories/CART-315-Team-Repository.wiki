@@ -1,7 +1,7 @@
 # **GAME DESIGN JOURNAL**
 *Macey McCormick, Hazel Thexton, Eugene Fournier*
 
-## **GROUP PROTOTYPE PLAYTEST 1**
+## **GROUP PROTOTYPE PLAYTEST 1 - MACEY**
 
 **initial design question**:
 * Does the implementation of mode specific mechanics encourage the player to use them meaningfully in their play experience?
