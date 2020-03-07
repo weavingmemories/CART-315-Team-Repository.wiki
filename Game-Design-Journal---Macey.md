@@ -26,4 +26,4 @@ Some players explained that when they played around with the modes and mechanics
 
 **playtest notes**
 
-* 
+* The most common thing is that the mechanics, and sometimes their purpose, confused the player (day/night, the purpose of placing lights, how the terrain mechanic worked, etc). Perhaps making them more obviously apparent/important or streamlining them would be best. Players who understood the mechanics did implement them fairly meaningfully however, which was an interesting note. They would leave lights for themselves as guiding posts and then switch mode to throw terrain to get across the chasms.
