@@ -18,3 +18,27 @@ The main design question this prototype explore is whether tying each mechanic t
 
 ## Comments
 From the playtests, it is obvious that the modes need balancing. Players generally enjoyed the chaotic nature of the platform mechanic, but I think it needs to be reined in and that creating platforms needs to become more limited in order to give the rest of the mechanics more chances to shine. Lights, on the other hand, should be less limited and the environment should contain less light emitting elements in order to make lights more necessary. 
+
+# Prototype 2
+This prototype consisted of very tall box with a rising killbox. With the left click, the player can throw a glowing ball and transform it into a platform with the right click. A progress bar on the side of the screen shows to the player their height in the box as well as the height of the killbox. The speed of the killbox varied at certain heights - changes in speed were represented by changes in wall color.
+
+The main design question this prototype explores is whether the mechanics combine to create a sense of urgency. Since I was working on the platform mechanic, I was also interested in whether players felt that the platform mechanic gave them sufficient means to escape the killbox.
+
+## Survey Questions
+* Do you feel that the throwing and transforming mechanic is intuitive?
+* Did you feel that the size of the platform and speed of the throw was appropriate to the size of the space?
+* Did you feel like the glow of the balls and the platforms helped you navigate the space?
+* Was having an infinite number of platforms positive or negative?
+
+## Playtests
+* In all playtests, players did not immediately understand that the killbox was dangerous, and were initially confused at being respawned. The color and texture of the killbox, unlike the red water from the playtest, did not immediately convey danger.
+* While some players did not notice the minimap, those who did found it a useful way to track their progress. Some players, however, did not associate the killbox on the minimap to the one in the level as they were not the same color.
+* Some players commented that, as the level was very high, there should have been save points at certain heights. Players either did not get to the speed change or were sufficiently adept that they were not strongly affected by it. Those who did reach it felt that the main danger was in falling off their platforms. 
+* Ball deactivation due to too many collisions did not really come into play for most players. 
+* Only one player realised that they could throw several platforms and transform them all at once. When prompted on the subject, this player felt that the challenge from the killbox and the risk of fall was sufficient that they did not feel like having a limited, rather than infinite, number of platforms would have positively impacted their play.
+* Players generally felt like the size and speed of the platforms was appropriate, though some felt that the space was too tight to navigate easily in combination with the mechanic. Others mentioned that the platform size forced them to think a bit about where to put them and that they enjoyed the related challenge.
+* Players criticized the angle of the platforms when they did not materialize horizontally. They did not feel as though they could climb on platforms with too strong of an angle and were discouraged from using them. Players did not strongly understand what cause platforms to appear at different angles and would have preferred all platforms to be mostly horizontal.
+* Players felt that the glow from the platforms was useful in tracking the throws and exploring the space. Players generally strongly enjoyed the glow's aesthetic.
+
+## Comments
+The playtest revealed that the players generally felt like the prototype offered a good challenge and a sense of pressure and urgence due to the combination of the somewhat fickle platforms and rising killbox. The size of the platforms seems to have been appropriate, but the angle came up as an issue more strongly than in other prototypes where there wasn't much consequences to falling. The mechanic in general seems to have been adopted quite easily, but players struggled to manage platform angle in their throws. Hence, the angle of platforms would need to be stabilized in further versions. Better color coordination between the minimap and the level will also be needed in further iterations.
