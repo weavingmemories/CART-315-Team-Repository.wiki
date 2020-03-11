@@ -2,7 +2,7 @@ Game Design Journal
 
 ***
 
-Team Playtest 1
+# **Team Playtest 1**
 
 Design Question: Does the implementation of mode specific mechanics encourage the player to use them meaningfully in their play experience?
 
@@ -42,7 +42,7 @@ Mixed results, depends on the changes that are made.
 ***
 
 
-Team Playtest 2
+**# Team Playtest 2**
 
 Design Question: Do the mechanics combine to create a sense of urgency and progression?
 
@@ -75,3 +75,4 @@ What other changes should be made to the minimap?
 Suggestion of color change or flashing when the killbox comes close to the player.
 
 ***
+Notes: Minimap is seen as useful, but is not yet fully integrated into gameplay. Should find a way to make using the minimap (and similar UI variants) either necessary or highly advantageous for the player.
