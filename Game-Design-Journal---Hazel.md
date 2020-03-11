@@ -37,3 +37,41 @@ Some thought it was ok while many thought it should be zoomed out to show more m
 
 Should the minimap remain the same across modes?
 Mixed results, depends on the changes that are made.
+
+
+***
+
+
+Team Playtest 2
+
+Design Question: Do the mechanics combine to create a sense of urgency and progression?
+
+***
+
+Survey:
+
+Did you notice the minimap?
+Most did, 2 players did not not notice it (too focused on not dying).
+
+***
+
+Were the minimap icons clear?
+Yes with most players, however one player wasn't sure what represented the player.
+One player noted that the colors of the level compared to the minimap were inconsistent.
+
+***
+
+Was the minimap helpful in playing?
+Generally yes, because it helped players see how far down the killbox was, and gave a sense of scale to the level, otherwise it would seem endless.
+
+***
+
+Was it clear from the minimap that the speed of the killbox changed?
+Yes for the single player that made it to the speed change. Not enough data.
+
+***
+
+What other changes should be made to the minimap?
+Suggestion of color change or flashing when the killbox comes close to the player.
+
+***
