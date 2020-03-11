@@ -27,3 +27,26 @@ Some players explained that when they played around with the modes and mechanics
 **playtest notes**
 
 * The most common thing is that the mechanics, and sometimes their purpose, confused the player (day/night, the purpose of placing lights, how the terrain mechanic worked, etc). Perhaps making them more obviously apparent/important or streamlining them would be best. Players who understood the mechanics did implement them fairly meaningfully however, which was an interesting note. They would leave lights for themselves as guiding posts and then switch mode to throw terrain to get across the chasms.
+
+## **GROUP PROTOTYPE PLAYTEST 2 - MACEY**
+
+**initial design question**:
+* Do the mechanics combine to create a sense of urgency and progression?
+
+**survey**:
+
+1. Was the verticality of the level (i.e., being much taller than it is a landscape) indicating that you had to go upward through the level?
+
+Players mostly agreed that because of the structure of the level combined with the rising killbox, they were inclined to move upwards. Some players expressed that the beginning might be too narrow. Possibly allowing the level to funnel inwards as you go up to increase difficulty over time might be a good addition.
+
+2. Did you feel as though the rising platform gave a sense of urgency to the player?
+
+Probably due to color, most players weren't sure what the rising platform would do until they respawned, and were a little confused. Players agreed that if it was red like in the last prototype, or looked like water or lava, they would be more inclined to understand. One player pointed out disparity between the color of the platform in the level vs. in the UI, which was yellow but red in the UI, and admitted that this confused them and they didn't relate the two.
+
+3. Knowing that there are various 'modes' of speed, did you think that would provide a bit of extra challenge/interest?
+
+Only one playtester made it to the changing speeds, and as they were doing quite well, they considered it a healthy bit of challenge. When players who didn't make it there heard about the mechanic, they all agreed it would be good for difficulty progression, but admitted it might be stressful.
+
+**playtest notes**
+
+It seems the most common two confusing aspects of this prototype were the lack of understanding the rising killbox, as well as worrying/not opting to climb platforms unless they were relatively flat. Perhaps by diminishing the risk at the start, as well as making it clear through texturing/coloring that the killbox is 'lethal', players will both feel urgency but the proper level progression that will allow them to build confidence and skills with the mechanic.
