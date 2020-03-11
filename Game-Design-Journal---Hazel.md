@@ -42,7 +42,7 @@ Mixed results, depends on the changes that are made.
 ***
 
 
-**# Team Playtest 2**
+# **Team Playtest 2**
 
 Design Question: Do the mechanics combine to create a sense of urgency and progression?
 
