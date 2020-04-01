@@ -50,3 +50,18 @@ Only one playtester made it to the changing speeds, and as they were doing quite
 **playtest notes**
 
 It seems the most common two confusing aspects of this prototype were the lack of understanding the rising killbox, as well as worrying/not opting to climb platforms unless they were relatively flat. Perhaps by diminishing the risk at the start, as well as making it clear through texturing/coloring that the killbox is 'lethal', players will both feel urgency but the proper level progression that will allow them to build confidence and skills with the mechanic.
+
+** GROUP PROTOTYPE TEST 3 - MACEY**
+
+**initial design question:**
+* Is the player motivated to seek out the pickups in each hidden room?
+
+**survey:**
+
+1. Is each section of the map well differentiated enough that you are able to generally situate where you are?
+
+2. How did the hallways feel to navigate?
+
+3. When you spotted a section of wall that stood out to you, did you think that there was possibly a way in/some way to interact with the scene?
+
+**playtest notes:**
