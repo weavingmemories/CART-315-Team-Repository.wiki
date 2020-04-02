@@ -60,8 +60,18 @@ It seems the most common two confusing aspects of this prototype were the lack o
 
 1. Is each section of the map well differentiated enough that you are able to generally situate where you are?
 
+Most players agreed that while the main sections were well differentiated, there weren't enough objects/differentiations between the areas within those (the entire first floor, the entire second floor, etc)
+
 2. How did the hallways feel to navigate?
+
+Players agreed that the hallways are very mazelike. They are clear to navigate, but the lack of distinguishing features signaled to players that they were trying to find something within. One playtester suggested that with the luminous throwing ball, the hallways could have benefited from being darker so as to light your path.
 
 3. When you spotted a section of wall that stood out to you, did you think that there was possibly a way in/some way to interact with the scene?
 
+All players seem to agree that seeing something different in the maze (the switch and door) made them want to interact with the scene, and they did so by throwing the light or attempting to collide with it themselves.
+
 **playtest notes:**
+
+It seems that the largest areas for improvement would be to properly furnish the hallways, not necessarily to overcrowd but to add possible signposts. The players seemed to rely a lot more on the minimap than necessarily watching the First Person view, which could hinder the sense of searching to some degree, but this is probably caused by the lack of signposts. Another thing: one player found themselves falling into a grey space without a respawn, so attempting to curb any possible out-of-map incidents with a general 'killbox' might be helpful.
+
+There was also a reported bug where the camera would sometimes rotate in position, which would have to be tested and replicated to figure out why.
