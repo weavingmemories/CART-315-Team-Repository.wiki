@@ -42,3 +42,22 @@ The main design question this prototype explores is whether the mechanics combin
 
 ## Comments
 The playtest revealed that the players generally felt like the prototype offered a good challenge and a sense of pressure and urgence due to the combination of the somewhat fickle platforms and rising killbox. The size of the platforms seems to have been appropriate, but the angle came up as an issue more strongly than in other prototypes where there wasn't much consequences to falling. The mechanic in general seems to have been adopted quite easily, but players struggled to manage platform angle in their throws. Hence, the angle of platforms would need to be stabilized in further versions. Better color coordination between the minimap and the level will also be needed in further iterations.
+
+# Prototype 3
+This prototype consisted of winding, maze like halls. The players were able to throw glowing balls. Some walls had switches on them, which the players could hit with the balls to open doors or generate platforms. Some rooms had pick up cubes and there were three sections. 
+
+The main design question was whether the level design motivated players to find all the rooms and pickups. My main question was whether collision activated switches were instinctive and easy to use.
+
+## Survey Questions
+   1. Did you find hitting the switches with the glowing balls easy or difficult? How so?
+   2. Did the switches convey to you that you needed to hit them?
+   3. When you saw something that seemed different or unusual, did you try to throw something at it?
+
+## Playtests
+*All players seemed to find hitting the switches fairly easy, especially since the number of balls they could throw was not limited. 
+* The switches seemed to convey to players that they needed to hit them, though some players complained that switches were not very visible.
+* The answer was unanimously yes: players tried to throw balls at things that seemed unusual.
+
+## Comments
+The playtest revealed that players found the switch mechanic intuitive and that the switches did a good job of conveying to the players that they needed to be hit, though they did not do a good job conveying to the players what exactly hitting the switches did.  
+I suspect that this was so clear because of the reduced number of mechanics and the sparseness of the environment: since there wasn't much in the way of items or wall decoration at all, the switches were very conspicuous. I am not certain they would have had the same effect in a busier environment.
